@@ -2,7 +2,7 @@
 
 **WIP · психологический хоррор от первого лица · Unreal Engine 5 · Blueprint и C++**
 
-**[▶ Смотреть видеодемонстрацию MEDS (Gameplay Demo)](https://github.com/neonkitts/MEDS/blob/main/MEDS_Gameplay_Demo.mov)**
+**[▶ Видеодемонстрация MEDS (Gameplay Demo)](https://github.com/neonkitts/MEDS/blob/main/MEDS_Gameplay_Demo.mov)** · [Скачать видео напрямую (MOV)](https://raw.githubusercontent.com/neonkitts/MEDS/main/MEDS_Gameplay_Demo.mov)
 
 [![Главное меню MEDS с силуэтом Александра на фоне фиолетового дыма](main-menu.jpg)](https://github.com/neonkitts/MEDS/blob/main/MEDS_Gameplay_Demo.mov)
 
